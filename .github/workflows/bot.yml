@@ -52,6 +52,9 @@ jobs:
           ML_SECRET:            ${{ secrets.ML_SECRET }}
           AMAZON_TAG:           ${{ secrets.AMAZON_TAG }}
           MAKE_WEBHOOK_URL:     ${{ secrets.MAKE_WEBHOOK_URL }}
+          MAKE_REDES_WEBHOOK:   ${{ secrets.MAKE_REDES_WEBHOOK }}  # publicación IG/FB (opcional)
+          REDES_ACTIVAS:        ${{ secrets.REDES_ACTIVAS }}        # "1" = encendido (opcional)
+          REDES_MAX_DIA:        ${{ secrets.REDES_MAX_DIA }}        # tope diario (opcional; def. 6)
           AFILIADOS_JSON:       ${{ secrets.AFILIADOS_JSON }}
           ADMIN_CHAT_ID:        ${{ secrets.ADMIN_CHAT_ID }}      # opcional (tu ID de Telegram)
           COMMUNITY_LINK: ${{ secrets.COMMUNITY_LINK }}
